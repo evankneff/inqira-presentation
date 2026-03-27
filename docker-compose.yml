@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  presentation:
+    build: .
+    ports:
+      - "8080:8080"
+    container_name: inqira-presentation
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production

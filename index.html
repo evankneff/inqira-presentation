@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inqira - Capstone Presentation</title>
+    <link rel="icon" type="image/svg+xml" href="logo.svg">
+
+    <!-- Reveal.js core CSS -->
+    <link rel="stylesheet" href="node_modules/reveal.js/dist/reset.css">
+    <link rel="stylesheet" href="node_modules/reveal.js/dist/reveal.css">
+    <link rel="stylesheet" href="node_modules/reveal.js/dist/theme/white.css">
+
+    <!-- Custom styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+
+            <!-- Slide 1: Title -->
+            <section>
+                <div class="logo-container">
+                    <img src="logo.svg" alt="Inqira Logo">
+                    <span class="brand-name">Inqira</span>
+                </div>
+                <h1 style="margin-top: 0.5em;">
+                    You collect what they say.<br>
+                    <span class="gradient-text">Now see what they did.</span>
+                </h1>
+                <p style="font-size: 1.1em; margin-top: 1.5em; color: var(--gray-600);">
+                    Behavioral Intelligence for Survey Quality Assurance
+                </p>
+                <p class="small-text" style="margin-top: 3em;">
+                    BYU Capstone Project 2026
+                </p>
+            </section>
+
+            <!-- Slide 2: The Problem -->
+            <section>
+                <h2>The Problem</h2>
+                <div style="margin-top: 2.5em;">
+                    <div class="stat-box" style="max-width: 700px;">
+                        <p class="stat-number">46%</p>
+                        <p class="stat-label">of survey data may be low-effort responses</p>
+                    </div>
+                    <p style="font-size: 1.05em; line-height: 1.7; margin-top: 2em; max-width: 900px; margin-left: auto; margin-right: auto;">
+                        Surveys are the backbone of research—especially in Information Systems.<br>
+                        But rushed, careless responses contaminate insights and skew conclusions.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Slide 3: Scale & Impact -->
+            <section>
+                <h2>Why This Matters</h2>
+                <div class="two-columns" style="margin-top: 2.5em; max-width: 1000px; margin-left: auto; margin-right: auto;">
+                    <div class="stat-box">
+                        <p class="stat-number">1.3B</p>
+                        <p class="stat-label">surveys delivered annually via Qualtrics alone</p>
+                    </div>
+                    <div class="stat-box">
+                        <p class="stat-number">5-10%</p>
+                        <p class="stat-label">bad data is enough to change research conclusions</p>
+                    </div>
+                </div>
+                <div class="highlight-box" style="margin-top: 2.5em;">
+                    <p style="margin: 0; font-size: 1em;">
+                        These surveys shape corporate decisions, public policy, and our understanding of human behavior. <strong>Quality matters.</strong>
+                    </p>
+                </div>
+            </section>
+
+            <!-- Slide 4: Current Solutions Fall Short -->
+            <section>
+                <h2>Current Solutions Fall Short</h2>
+                <div class="max-w-900" style="margin-top: 2.5em;">
+                    <div class="feature-card" style="margin-bottom: 1.5em;">
+                        <h4>❌ Attention Checks</h4>
+                        <p>"Select 'Strongly Agree' if you're paying attention"</p>
+                        <p style="color: var(--purple-primary); margin-top: 0.8em; font-weight: 600;">
+                            → Easily gamed without true engagement
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <h4>❌ Time Thresholds</h4>
+                        <p>Flag respondents who finish "too fast"</p>
+                        <p style="color: var(--purple-primary); margin-top: 0.8em; font-weight: 600;">
+                            → Just leave the tab open to inflate time
+                        </p>
+                    </div>
+                </div>
+                <p style="margin-top: 2.5em; font-size: 1.15em; font-weight: 700; color: var(--purple-primary);">
+                    We need something that reflects how people <em>think</em>,<br>not just what they answer.
+                </p>
+            </section>
+
+            <!-- Slide 5: Meet the Team -->
+            <section>
+                <h2>Meet the Team</h2>
+                <div class="team-grid" style="margin-top: 2.5em;">
+                    <div class="team-member">
+                        <img src="photos/coleman.png" alt="Coleman" class="team-avatar" style="object-fit: cover; object-position: center 20%;">
+                        <h4>Coleman</h4>
+                        <p>Technical Lead</p>
+                    </div>
+                    <div class="team-member">
+                        <img src="photos/evan.jpeg" alt="Evan" class="team-avatar" style="object-fit: cover; object-position: center 20%;">
+                        <h4>Evan</h4>
+                        <p>Software Engineer</p>
+                    </div>
+                    <div class="team-member">
+                        <img src="photos/natali.jpeg" alt="Natali" class="team-avatar" style="object-fit: cover; object-position: center center;">
+                        <h4>Natali</h4>
+                        <p>Product Manager</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 6: Our Solution -->
+            <section>
+                <h2>Our Solution</h2>
+                <h3 class="gradient-text" style="margin-bottom: 2em;">
+                    Behavioral Intelligence Built Into Qualtrics
+                </h3>
+                <div class="feature-grid" style="max-width: 1000px; margin-left: auto; margin-right: auto;">
+                    <div class="feature-card">
+                        <div class="feature-icon">📊</div>
+                        <h4>50+ Metrics</h4>
+                        <p>Track mouse movements, clicks, scrolling, and focus patterns in real-time</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎯</div>
+                        <h4>Zero Friction</h4>
+                        <p>Drop in a script. No survey redesign. No respondent-facing changes.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔬</div>
+                        <h4>Research-Backed</h4>
+                        <p>Based on ICIS 2025 publication with Dr. Jeff Jenkins (BYU)</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 7: Key Metrics -->
+            <section>
+                <h2>Key Behavioral Metrics</h2>
+                <p style="margin-bottom: 2em; font-size: 1em; max-width: 850px; margin-left: auto; margin-right: auto;">
+                    We don't just count clicks—we analyze <em>patterns</em> that reveal cognitive engagement.
+                </p>
+                <div class="metrics-grid" style="max-width: 900px; margin-left: auto; margin-right: auto;">
+                    <div class="metric-item">
+                        <span class="metric-name">Wandering Index</span>
+                        Measures attention drift across the page
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-name">Jerk Cost</span>
+                        Sudden changes in mouse movement (attention shifts)
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-name">Path Efficiency</span>
+                        How directly users navigate to responses
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-name">Click Ratio</span>
+                        Engagement with interactive elements
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-name">Speed per Question</span>
+                        Time analysis at granular level
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-name">Focus Switches</span>
+                        Tab/window changes during survey
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 8: Architecture -->
+            <section>
+                <h2>System Architecture</h2>
+                <div class="architecture-box" style="margin-top: 2em; max-width: 950px;">
+                    <div class="arch-step">
+                        <strong>1. Collection</strong>
+                        <p>Tracking script → API Gateway → Lambda → S3 (Raw Events)</p>
+                    </div>
+                    <div class="arch-step">
+                        <strong>2. Processing</strong>
+                        <p>Lambda calculates 50+ metrics + classifies response quality</p>
+                    </div>
+                    <div class="arch-step">
+                        <strong>3. Classification</strong>
+                        <p>4 suspicion signals → composite score → "acceptable", "review", or "low_quality"</p>
+                    </div>
+                    <div class="arch-step">
+                        <strong>4. Dashboard</strong>
+                        <p>Next.js app visualizes insights → export cleaned datasets</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 9: Demo -->
+            <section>
+                <h2>Live Demo</h2>
+                <div class="highlight-box" style="margin-top: 2.5em; padding: 2em 2.5em;">
+                    <h3 style="margin-top: 0; font-size: 1.4em; margin-bottom: 0.8em;">What You'll See:</h3>
+                    <ul style="margin-top: 1.5em;">
+                        <li style="padding: 0.6em 0 0.6em 2.5em;">Embedding the tracking script in Qualtrics</li>
+                        <li style="padding: 0.6em 0 0.6em 2.5em;">The Inqira dashboard showing real survey data</li>
+                        <li style="padding: 0.6em 0 0.6em 2.5em;">Drilling into a specific "low_quality" response</li>
+                        <li style="padding: 0.6em 0 0.6em 2.5em;">What the behavioral metrics reveal about attention</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Slide 10: Results & Validation -->
+            <section>
+                <h2>Results & Validation</h2>
+                <div class="two-columns" style="margin-top: 2.5em; max-width: 1000px; margin-left: auto; margin-right: auto; align-items: start;">
+                    <div>
+                        <div class="stat-box">
+                            <p class="stat-number">✓</p>
+                            <p class="stat-label">Published at ICIS 2025</p>
+                        </div>
+                        <p style="margin-top: 1.5em; font-size: 0.9em; text-align: left;">
+                            "From Clicks to Cognition: Detecting Thoughtful Engagement in Digital Surveys Through Behavioral Metrics"
+                        </p>
+                    </div>
+                    <div>
+                        <div class="highlight-box">
+                            <h4 style="margin-top: 0;">Key Findings:</h4>
+                            <ul style="font-size: 0.85em;">
+                                <li>Behavioral patterns are statistically significant predictors of attentiveness</li>
+                                <li>Single metrics fail—it's the combination that works</li>
+                                <li>Our classifier outperforms traditional attention checks</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 11: Limitations & Lessons -->
+            <section>
+                <h2>Limitations & Lessons Learned</h2>
+                <div class="two-columns" style="margin-top: 2.5em; max-width: 1000px; margin-left: auto; margin-right: auto; align-items: start;">
+                    <div>
+                        <h3 style="font-size: 1.3em; margin-bottom: 1.5em;">Limitations</h3>
+                        <ul style="text-align: left;">
+                            <li>Currently Qualtrics-only</li>
+                            <li>Requires JavaScript enabled</li>
+                            <li>Doesn't catch all bot types</li>
+                            <li>Privacy considerations for tracking</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 style="font-size: 1.3em; margin-bottom: 1.5em;">Lessons Learned</h3>
+                        <ul style="text-align: left;">
+                            <li>Behavioral patterns are hard to fake</li>
+                            <li>Real-time processing is critical</li>
+                            <li>Researchers want actionable insights, not raw data</li>
+                            <li>Balancing granularity with privacy</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 12: Path Forward -->
+            <section>
+                <h2>Path Forward</h2>
+                <div class="feature-grid" style="margin-top: 2.5em; max-width: 1000px; margin-left: auto; margin-right: auto;">
+                    <div class="feature-card">
+                        <div class="feature-icon">🚀</div>
+                        <h4>Platform Expansion</h4>
+                        <p>SurveyMonkey, Typeform, Google Forms support</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🤖</div>
+                        <h4>ML Classification</h4>
+                        <p>Move from deterministic to predictive models</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h4>Real-Time Alerts</h4>
+                        <p>Flag low-quality responses as they happen</p>
+                    </div>
+                </div>
+                <div class="highlight-box" style="margin-top: 2.5em;">
+                    <p style="margin: 0; font-size: 0.95em;">
+                        <strong>Broader Applications:</strong> This approach could detect engagement in online learning, e-commerce checkout flows, and form completion.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Slide 13: Impact -->
+            <section>
+                <h2>The Impact</h2>
+                <div style="margin-top: 3em;">
+                    <p style="font-size: 1.2em; line-height: 1.7; margin-bottom: 2.5em; max-width: 900px; margin-left: auto; margin-right: auto;">
+                        Every year, billions of surveys shape the decisions that affect us all.<br>
+                        <span class="gradient-text" style="font-weight: 800;">
+                            Inqira ensures those decisions are built on solid ground.
+                        </span>
+                    </p>
+                    <div class="stat-box" style="max-width: 800px;">
+                        <p style="font-size: 1.2em; margin: 0; color: var(--gray-700); font-weight: 600;">
+                            Better data → Better insights → Better decisions
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Slide 14: Closing -->
+            <section>
+                <div class="logo-container" style="margin-top: 2em;">
+                    <img src="logo.svg" alt="Inqira Logo">
+                    <span class="brand-name">Inqira</span>
+                </div>
+                <h2 style="margin-top: 2em;">
+                    You collect what they say.<br>
+                    <span class="gradient-text">Now see what they did.</span>
+                </h2>
+                <p style="font-size: 1.3em; margin-top: 3em; margin-bottom: 2em; font-weight: 600;">
+                    Thank you.
+                </p>
+                <p class="small-text">
+                    Coleman, Evan, Natali<br>
+                    BYU Capstone 2026
+                </p>
+            </section>
+
+        </div>
+    </div>
+
+    <!-- Reveal.js core -->
+    <script src="node_modules/reveal.js/dist/reveal.js"></script>
+
+    <!-- Initialize Reveal.js -->
+    <script>
+        // Handle both v5 and v6 of reveal.js
+        const RevealInstance = window.Reveal || window.RevealDefault || Reveal;
+
+        RevealInstance.initialize({
+            hash: true,
+            slideNumber: 'c/t',
+            showSlideNumber: 'all',
+            transition: 'slide',
+            transitionSpeed: 'default',
+            backgroundTransition: 'fade',
+            center: true,
+            width: 1920,
+            height: 1080,
+            margin: 0.1,
+            minScale: 0.2,
+            maxScale: 2.0,
+            controls: true,
+            progress: true,
+            history: true,
+            overview: true,
+            keyboard: true,
+            touch: true,
+            embedded: false,
+            loop: false,
+            rtl: false,
+            navigationMode: 'default',
+            shuffle: false,
+            fragments: true,
+            fragmentInURL: false,
+            help: true,
+            pause: true,
+            autoSlide: 0,
+            autoSlideStoppable: true,
+            mouseWheel: false,
+            hideInactiveCursor: true,
+            hideCursorTime: 5000,
+            previewLinks: false,
+            focusBodyOnPageVisibilityChange: true,
+            viewDistance: 3,
+            mobileViewDistance: 2,
+            display: 'block',
+            hideAddressBar: true,
+        }).then(() => {
+            console.log('Reveal.js initialized successfully');
+            console.log('Keyboard shortcuts enabled:', RevealInstance.getConfig().keyboard);
+        }).catch((error) => {
+            console.error('Error initializing Reveal.js:', error);
+        });
+    </script>
+</body>
+</html>

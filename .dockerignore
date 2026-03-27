@@ -1,0 +1,10 @@
+node_modules
+npm-debug.log
+.git
+.gitignore
+README.md
+SPEAKER_SCRIPT.md
+QUICK_REFERENCE.md
+start.sh
+.DS_Store
+*.md

@@ -1,0 +1,22 @@
+{
+  "name": "presentation",
+  "version": "1.0.0",
+  "description": "Professional reveal.js presentation for the BYU Capstone project, matching the Inqira brand UI.",
+  "main": "index.html",
+  "scripts": {
+    "start": "http-server -p 8080",
+    "dev": "http-server -p 8080 -o",
+    "docker:build": "docker build -t inqira-presentation .",
+    "docker:run": "docker run -p 8080:8080 inqira-presentation",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down"
+  },
+  "keywords": ["presentation", "reveal.js", "inqira"],
+  "author": "Inqira Team",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "reveal.js": "^6.0.0",
+    "http-server": "^14.1.1"
+  }
+}

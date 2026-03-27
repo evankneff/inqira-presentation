@@ -1,0 +1,363 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+    --purple-primary: #8c52ff;
+    --purple-dark: #260349;
+    --purple-light: #a78bfa;
+    --blue-accent: #3b82f6;
+    --gray-50: #f8fafc;
+    --gray-600: #475569;
+    --gray-700: #334155;
+    --gray-900: #0f172a;
+}
+
+/* Override reveal.js defaults */
+.reveal {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 32px;
+    background: linear-gradient(135deg, #f8fafc 0%, #ffffff 50%, #eff6ff 100%);
+}
+
+.reveal .slides {
+    text-align: center;
+}
+
+/* Typography */
+.reveal h1,
+.reveal h2,
+.reveal h3,
+.reveal h4 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    text-transform: none;
+    color: var(--gray-900);
+    margin-bottom: 0.5em;
+    line-height: 1.2;
+}
+
+.reveal h1 {
+    font-size: 2.8em;
+    font-weight: 800;
+    margin-bottom: 0.3em;
+}
+
+.reveal h2 {
+    font-size: 2.3em;
+    margin-bottom: 0.8em;
+}
+
+.reveal h3 {
+    font-size: 1.7em;
+    margin-bottom: 0.6em;
+}
+
+.reveal h4 {
+    font-size: 1.2em;
+    margin-bottom: 0.4em;
+}
+
+.reveal p {
+    font-size: 1em;
+    line-height: 1.6;
+    color: var(--gray-600);
+    margin-bottom: 1em;
+}
+
+/* Gradient text */
+.gradient-text {
+    background: linear-gradient(135deg, var(--purple-primary) 0%, var(--blue-accent) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    display: inline-block;
+}
+
+/* Logo */
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 2em;
+}
+
+.logo-container img {
+    width: 100px;
+    height: 100px;
+}
+
+.logo-container .brand-name {
+    font-size: 3em;
+    font-weight: 800;
+    background: linear-gradient(135deg, var(--purple-primary) 0%, var(--purple-dark) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* Stat boxes */
+.stat-box {
+    background: white;
+    border-radius: 20px;
+    padding: 2em;
+    box-shadow: 0 8px 30px rgba(140, 82, 255, 0.12);
+    border: 2px solid rgba(140, 82, 255, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin: 1em auto;
+}
+
+.stat-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px rgba(140, 82, 255, 0.2);
+}
+
+.stat-number {
+    font-size: 10em;
+    font-weight: 900;
+    background: linear-gradient(135deg, var(--purple-primary) 0%, var(--blue-accent) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin: 0;
+    line-height: 1;
+}
+
+.stat-label {
+    font-size: 0.95em;
+    color: var(--gray-600);
+    margin-top: 0.8em;
+    line-height: 1.4;
+}
+
+/* Grids */
+.two-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2em;
+    align-items: start;
+    margin: 2em 0;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5em;
+    margin: 2em 0;
+}
+
+.metrics-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1em;
+    margin: 2em 0;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3em;
+    margin: 2em auto;
+    max-width: 1100px;
+}
+
+/* Cards */
+.feature-card, .metric-item {
+    background: white;
+    padding: 1.5em;
+    border-radius: 16px;
+    border: 2px solid rgba(140, 82, 255, 0.12);
+    text-align: left;
+    transition: all 0.3s ease;
+}
+
+.feature-card:hover, .metric-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(140, 82, 255, 0.15);
+    border-color: rgba(140, 82, 255, 0.3);
+}
+
+.feature-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, rgba(140, 82, 255, 0.15) 0%, rgba(59, 130, 246, 0.15) 100%);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1em;
+    font-size: 28px;
+}
+
+.feature-card h4, .metric-item h4 {
+    font-size: 1.1em;
+    margin-bottom: 0.5em;
+    color: var(--gray-900);
+}
+
+.feature-card p, .metric-item p {
+    font-size: 0.85em;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.metric-name {
+    font-weight: 700;
+    color: var(--purple-primary);
+    font-size: 1em;
+    display: block;
+    margin-bottom: 0.3em;
+}
+
+/* Team members */
+.team-member {
+    text-align: center;
+}
+
+.team-avatar {
+    width: 200px;
+    height: 200px;
+    background: linear-gradient(135deg, var(--purple-primary) 0%, var(--blue-accent) 100%);
+    border-radius: 50%;
+    margin: 0 auto 1.2em;
+    object-fit: cover;
+    border: 5px solid rgba(140, 82, 255, 0.2);
+    box-shadow: 0 8px 25px rgba(140, 82, 255, 0.15);
+}
+
+.team-member h4 {
+    font-size: 1.6em;
+    margin: 0.5em 0 0.3em;
+    color: var(--gray-900);
+}
+
+.team-member p {
+    font-size: 1.1em;
+    color: var(--purple-primary);
+    font-weight: 600;
+    margin: 0;
+}
+
+/* Highlight box */
+.highlight-box {
+    background: linear-gradient(135deg, rgba(140, 82, 255, 0.08) 0%, rgba(59, 130, 246, 0.08) 100%);
+    border-left: 5px solid var(--purple-primary);
+    padding: 1.5em 2em;
+    border-radius: 12px;
+    margin: 1.5em auto;
+    max-width: 900px;
+}
+
+.highlight-box h3, .highlight-box h4 {
+    margin-top: 0;
+}
+
+/* Architecture box */
+.architecture-box {
+    background: white;
+    border-radius: 16px;
+    padding: 2em;
+    box-shadow: 0 8px 30px rgba(140, 82, 255, 0.12);
+    border: 2px solid rgba(140, 82, 255, 0.15);
+    text-align: left;
+    margin: 2em auto;
+}
+
+.arch-step {
+    margin-bottom: 1.5em;
+    padding-bottom: 1.5em;
+    border-bottom: 1px solid rgba(140, 82, 255, 0.1);
+}
+
+.arch-step:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.arch-step strong {
+    color: var(--purple-primary);
+    font-size: 1.2em;
+    display: block;
+    margin-bottom: 0.5em;
+}
+
+.arch-step p {
+    margin: 0 0 0 1.5em;
+    font-size: 0.9em;
+}
+
+/* Lists */
+.reveal ul {
+    list-style: none;
+    padding: 0;
+    margin: 1.5em 0;
+}
+
+.reveal ul li {
+    padding: 0.7em 0 0.7em 2.5em;
+    position: relative;
+    font-size: 0.9em;
+    color: var(--gray-700);
+    line-height: 1.5;
+    text-align: left;
+}
+
+.reveal ul li:before {
+    content: "→";
+    position: absolute;
+    left: 0.5em;
+    color: var(--purple-primary);
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+/* Utility classes */
+.small-text {
+    font-size: 0.7em !important;
+    color: var(--gray-600) !important;
+}
+
+.max-w-800 {
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.max-w-900 {
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.mt-1 { margin-top: 1em; }
+.mt-2 { margin-top: 2em; }
+.mt-3 { margin-top: 3em; }
+.mb-1 { margin-bottom: 1em; }
+.mb-2 { margin-bottom: 2em; }
+.mb-3 { margin-bottom: 3em; }
+
+/* Slide-specific adjustments */
+.reveal .slides section {
+    height: 100%;
+    padding: 2em;
+}
+
+/* Override reveal.js spacing */
+.reveal .slides > section,
+.reveal .slides > section > section {
+    padding: 0;
+}
+
+/* Progress bar */
+.reveal .progress {
+    background: rgba(140, 82, 255, 0.1);
+}
+
+.reveal .progress span {
+    background: linear-gradient(90deg, var(--purple-primary) 0%, var(--blue-accent) 100%);
+}
+
+/* Controls */
+.reveal .controls {
+    color: var(--purple-primary);
+}
